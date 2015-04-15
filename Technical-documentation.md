@@ -1,6 +1,12 @@
 ## Introduction
 
-The web application is the core application in the vehicle management project. It caters to the needs of four types of people: security admin, security guard, residents and visitors to the institute.
+This web application forms the core of the vehicle management [project](https://github.com/cs243iitg/). It is meant to be used by the security department of a university to manage processes like vehicle registration, entry logs, parking and theft reporting. It caters to the needs of four types of people: security admin, security guard, residents and visitors.
+
+###### Table of Contents
+1. [Technical Requirement](https://github.com/cs243iitg/vehicle-webapp/wiki/Technical-documentation#technical-requirement)
+2. [Functioning](https://github.com/cs243iitg/vehicle-webapp/wiki/Technical-documentation#general-functioning)
+3. [Architecture](https://github.com/cs243iitg/vehicle-webapp/wiki/Technical-documentation#architecture)
+4. [Implementation](https://github.com/cs243iitg/vehicle-webapp/wiki/Technical-documentation#implementation)
 
 ## Technical requirement
 
@@ -31,9 +37,38 @@ The browser should satisfy the following requirements:
 - Opera 10.6+
 - Chrome 8+
 
+## Functioning
 
-## General Functioning
+#### Permissions
+
+The permissions given to different types of users are:
+
+##### Security Admin
+The Security Admin can view and modify any data in the website through Django Admin (/admin).
+Through the main website (/vms), he can:
+- View entry logs, upload logs as CSV,
+- Add and view suspicious vehicle and theft reports,
+- Modify and view parking slot status,
+- Issue and block entry passes,
+- View security guards list, guards on duty and upload these as CSV,
+- Update and view Bus timings.
+The admin also includes the permissions given to a resident.
+
+##### Security Guard
+Security guard can add vehicle logs, view vehicle passes.
+
+##### Resident
+A user can register his vehicle, report and cancel theft and suspicious vehicles.
+
+##### Visitor
+Visitors can only view the Bus timings.
 
 ## Architecture
+
+The relationship between different entities is represented in the following diagram:
+
+***
+![Entity Relationship Diagram of vehicle-webapp](https://dl.dropboxusercontent.com/u/6389632/ERD_vehicle-webapp.png)
+***
 
 ## Implementation
