@@ -20,10 +20,13 @@ The following django dependencies are being used:
 - [Django REST framework](http://www.django-rest-framework.org/) 3.1+
 - [Django datetime widget](https://github.com/asaglimbeni/django-datetime-widget) 0.9+
 - [Django crispy forms](http://django-crispy-forms.readthedocs.org/) 1.1+
+- [Pillow](http://pillow.readthedocs.org/)
+- [pytz](http://sourceforge.net/projects/pytz/)
+- [Report Lab](http://www.reportlab.com/)
 
 For installing Python 2 or 3, please go through their [downloads](https://www.python.org/downloads/) page. You can install other server dependencies using pip:
 
-    pip install Django==1.8 djangorestframework django-crispy-forms django-datetime-widget
+    pip install Django==1.8 djangorestframework django-crispy-forms django-datetime-widget Pillow pytz reportlab
 
 Alternatively, the dependencies can be downloaded from [Python Package Index](https://pypi.python.org/pypi).
 
@@ -71,4 +74,10 @@ The relationship between different entities is represented in the following diag
 ![Entity Relationship Diagram of vehicle-webapp](https://dl.dropboxusercontent.com/u/6389632/ERD_vehicle-webapp.png)
 ***
 
-## Implementation
+## For developers
+
+##### Django
+For developing this website, the developers requires knowledge of the following functionalities of Django:
+- Basic model, view and template architecture as in the [tutorials](https://docs.djangoproject.com/en/1.8/intro/tutorial01/).
+- For generating forms directly from models, [ModelForms](https://docs.djangoproject.com/en/1.8/topics/forms/modelforms/) are used.
+- Django defaults
