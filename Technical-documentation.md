@@ -8,6 +8,7 @@ This web application forms the core of the vehicle management [project](https://
 3. [Architecture](https://github.com/cs243iitg/vehicle-webapp/wiki/Technical-documentation#architecture)
 4. [Implementation](https://github.com/cs243iitg/vehicle-webapp/wiki/Technical-documentation#implementation)
 
+
 ## Technical requirement
 
 #### Server requirements
@@ -20,9 +21,9 @@ The following django dependencies are being used:
 - [Django REST framework](http://www.django-rest-framework.org/) 3.1+
 - [Django datetime widget](https://github.com/asaglimbeni/django-datetime-widget) 0.9+
 - [Django crispy forms](http://django-crispy-forms.readthedocs.org/) 1.1+
-- [Pillow](http://pillow.readthedocs.org/)
-- [pytz](http://sourceforge.net/projects/pytz/)
-- [Report Lab](http://www.reportlab.com/)
+- [Pillow](http://pillow.readthedocs.org/) 2.8+
+- [pytz](http://sourceforge.net/projects/pytz/) 2015.2
+- [Report Lab](http://www.reportlab.com/) 3.1.44
 
 For installing Python 2 or 3, please go through their [downloads](https://www.python.org/downloads/) page. You can install other server dependencies using pip:
 
@@ -39,6 +40,7 @@ The browser should satisfy the following requirements:
 - Safari 3+
 - Opera 10.6+
 - Chrome 8+
+
 
 ## Functioning
 
@@ -66,6 +68,7 @@ A user can register his vehicle, report and cancel theft and suspicious vehicles
 ##### Visitor
 Visitors can only view the Bus timings.
 
+
 ## Architecture
 
 The relationship between different entities is represented in the following diagram:
@@ -74,10 +77,13 @@ The relationship between different entities is represented in the following diag
 ![Entity Relationship Diagram of vehicle-webapp](https://dl.dropboxusercontent.com/u/6389632/ERD_vehicle-webapp.png)
 ***
 
+
 ## For developers
 
 ##### Django
+
 For developing this website, the developers requires knowledge of the following functionalities of Django:
-- Basic model, view and template architecture as in the [tutorials](https://docs.djangoproject.com/en/1.8/intro/tutorial01/).
+- Basics of model, view and template architecture as in the [tutorials](https://docs.djangoproject.com/en/1.8/intro/tutorial01/).
 - For generating forms directly from models, [ModelForms](https://docs.djangoproject.com/en/1.8/topics/forms/modelforms/) are used.
-- Django defaults
+- Django's default [authentication](https://docs.djangoproject.com/en/1.8/topics/auth/) is used for resident, admin and guard login.
+- For reference of different types of fields in models, click [here](https://docs.djangoproject.com/en/1.8/ref/models/fields/).
